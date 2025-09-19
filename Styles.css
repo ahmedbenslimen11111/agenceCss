@@ -1,0 +1,42 @@
+/* style.css */
+
+/* Hero Section */
+/* Logo in Navbar */
+.navbar .logo {
+        height: 88px;
+    width: 129px;
+    object-fit: contain;
+    filter: grayscale(37);
+}
+
+.hero-section {
+    height: 80vh;
+    background: url('https://source.unsplash.com/1600x900/?travel,scenery') no-repeat center center/cover;
+}
+
+/* Navbar overrides */
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+/* Cards hover effect */
+.card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+/* Footer icons spacing */
+footer a {
+    font-size: 1.2rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+    .hero-section p {
+        font-size: 1rem;
+    }
+}
