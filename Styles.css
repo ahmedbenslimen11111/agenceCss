@@ -3,7 +3,7 @@
 /* Hero Section */
 /* Logo in Navbar */
 .navbar .logo {
-        height: 88px;
+    height: 88px;
     width: 129px;
     object-fit: contain;
     filter: grayscale(37);
@@ -39,4 +39,14 @@ footer a {
     .hero-section p {
         font-size: 1rem;
     }
+}
+
+
+img{
+    width: 415px;
+    height: 277px;
+}
+
+.card-text{
+    height: 50px;
 }
